@@ -34,37 +34,35 @@ I'm James — a software developer who enjoys working across the stack, from web
 
 <br/>
 
-## Tech Stack
-
 <div align="center">
 
-**Languages**
-<br/>
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,cpp,python,go" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18&height=120&section=header&text=Tech%20Stack&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" />
 
-**Frontend**
+<h3>⚡ Languages</h3>
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,cpp,python,go,dotnet&perline=8" />
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind" />
-
+<h3>🎨 Frontend</h3>
+<img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind&perline=8" />
+<br/><br/>
 <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
 
-**Backend & Frameworks**
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,django,fastapi,nestjs" />
-
+<h3>⚙️ Backend & Frameworks</h3>
+<img src="https://skillicons.dev/icons?i=nodejs,express,django,fastapi,nestjs&perline=8" />
+<br/><br/>
 <img src="https://img.shields.io/badge/Windows_Forms-0078D4?style=for-the-badge&logo=windows&logoColor=white" />
 
-**Databases**
+<h3>🗄️ Databases</h3>
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres&perline=8" />
 
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgresql" />
+<h3>🛠️ Tools & Platforms</h3>
+<img src="https://skillicons.dev/icons?i=docker,git,github,vercel,vscode,postman&perline=8" />
 
-**Tools & Platforms**
+<h3>🔌 Embedded / Hardware</h3>
+<img src="https://skillicons.dev/icons?i=arduino&perline=8" />
 
-<img src="https://skillicons.dev/icons?i=docker,git,github,vercel,vscode,postman" />
+<br/>
 
-**Embedded / Hardware**
-
-<img src="https://skillicons.dev/icons?i=arduino" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18&height=100&section=footer" width="100%" />
 
 </div>
 
