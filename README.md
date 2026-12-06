@@ -83,7 +83,7 @@ I'm James — a software developer who enjoys working across the stack, from web
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=jhamez-cloud&theme=tokyo-night&hide_border=true" width="90%" />
+![Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=jhamez-cloud&theme=github-compact&hide_border=true)
 
 </div>
 
